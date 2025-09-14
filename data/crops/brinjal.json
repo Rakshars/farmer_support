@@ -1,0 +1,69 @@
+{
+  "crop_name": "brinjal",
+  "local_varieties": [
+    {
+      "name": "Arka Anand",
+      "duration_days": 120,
+      "season": "year_round",
+      "yield_potential": "25-30 tons/hectare"
+    },
+    {
+      "name": "Pusa Purple Long",
+      "duration_days": 110, 
+      "season": "winter_summer",
+      "yield_potential": "20-25 tons/hectare"
+    },
+    {
+      "name": "Local Round",
+      "duration_days": 100,
+      "season": "year_round",
+      "yield_potential": "15-20 tons/hectare"
+    }
+  ],
+  "growth_stages": {
+    "planting": {
+      "days": "0-30",
+      "activities": ["Prepare nursery bed", "Sow seeds", "Prepare main field"],
+      "fertilizer": "Apply farmyard manure 10 tons/hectare in main field",
+      "water_requirement": "Light watering in nursery"
+    },
+    "seedling": {
+      "days": "30-45",
+      "activities": ["Transplant 30-day old seedlings", "Provide shade initially", "Apply mulch"],
+      "fertilizer": "DAP 100 kg/hectare + Potash 50 kg/hectare as basal dose",
+      "water_requirement": "Water immediately after transplanting"
+    },
+    "vegetative": {
+      "days": "45-70",
+      "activities": ["Stake plants", "Remove lower branches", "Weed control"],
+      "fertilizer": "Urea 50 kg/hectare at 30 and 60 days after transplanting",
+      "water_requirement": "Water twice weekly, avoid waterlogging"
+    },
+    "flowering": {
+      "days": "70-90", 
+      "activities": ["Monitor for fruit borer", "Hand pollination if needed", "Remove diseased fruits"],
+      "fertilizer": "Urea 25 kg/hectare + Potash 25 kg/hectare",
+      "water_requirement": "Regular watering essential for fruit development"
+    },
+    "harvesting": {
+      "days": "90-120",
+      "activities": ["Harvest tender fruits regularly", "Handle with care", "Continue pest monitoring"],
+      "fertilizer": "Continue feeding for extended harvest",
+      "water_requirement": "Maintain soil moisture for continuous production"
+    }
+  },
+  "common_problems": [
+    {
+      "problem": "Fruit and shoot borer",
+      "symptoms": "Holes in fruits and shoots, wilting",
+      "solution": "Spray Spinosad or install pheromone traps",
+      "prevention": "Remove affected shoots, regular monitoring"
+    },
+    {
+      "problem": "Bacterial wilt",
+      "symptoms": "Sudden wilting of plants",
+      "solution": "Remove affected plants, soil treatment with bleaching powder",
+      "prevention": "Crop rotation, use of resistant varieties"
+    }
+  ]
+}

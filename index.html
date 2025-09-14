@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Advisory System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌾 Farmer Advisory System</h1>
+            <p>Personalized farming advice using local crop data and weather conditions</p>
+        </div>
+        
+        <div class="demo-note">
+            <strong>Local JSON Version:</strong> This system loads crop data, weather information, and advisory rules from local JSON files. Update the JSON files to customize for your region.
+        </div>
+        
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading crop data and advisory rules...</p>
+        </div>
+        
+        <div id="error-container" class="hidden"></div>
+        
+        <div id="main-content" class="hidden">
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="location">📍 Location</label>
+                    <select id="location">
+                        <option value="">Select Location...</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="crop">🌱 Crop</label>
+                    <select id="crop">
+                        <option value="">Select Crop...</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="stage">📊 Growth Stage</label>
+                    <select id="stage">
+                        <option value="">Select Stage...</option>
+                        <option value="planting">Planting</option>
+                        <option value="seedling">Seedling</option>
+                        <option value="vegetative">Vegetative</option>
+                        <option value="flowering">Flowering</option>
+                        <option value="harvesting">Harvesting</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="activity">⚡ Planned Activity</label>
+                    <select id="activity">
+                        <option value="">Select Activity...</option>
+                        <option value="spraying">Pesticide Spraying</option>
+                        <option value="fertilizing">Fertilizing</option>
+                        <option value="watering">Irrigation</option>
+                        <option value="harvesting">Harvesting</option>
+                        <option value="planting">Planting</option>
+                    </select>
+                </div>
+            </div>
+            
+            <button class="get-advice-btn" onclick="getAdvice()" id="adviceBtn">
+                <span class="btn-text">Get Personalized Advisory</span>
+                <span class="btn-icon">🚀</span>
+            </button>
+            
+            <div id="results" class="advice-section hidden">
+                <div id="weather-info" class="weather-info">
+                    <h3>🌤️ Current Weather Conditions</h3>
+                    <div class="weather-grid" id="weather-grid">
+                        <!-- Weather data will be inserted here -->
+                    </div>
+                </div>
+                
+                <div id="crop-info" class="crop-info">
+                    <h3>🌱 Crop Stage Information</h3>
+                    <div id="stage-details" class="stage-details">
+                        <!-- Crop stage details will be inserted here -->
+                    </div>
+                </div>
+                
+                <div class="advice-header">
+                    <h3>📋 Advisory Recommendations</h3>
+                    <div class="advice-summary" id="advice-summary">
+                        <!-- Summary will be inserted here -->
+                    </div>
+                </div>
+                
+                <div id="advice-cards">
+                    <!-- Advice cards will be inserted here -->
+                </div>
+                
+                <div class="pest-alerts" id="pest-alerts">
+                    <h3>🐛 Pest & Disease Alerts</h3>
+                    <div id="pest-cards">
+                        <!-- Pest alert cards will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>Built with ❤️ for farmers | Data updated: <span id="last-updated"></span></p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+  "rules": [
+    {
+      "rule_id": "weather_rain_spray",
+      "category": "weather",
+      "priority": "urgent",
+      "condition": {
+        "rainfall_probability": ">70",
+        "activity": "spraying"
+      },
+      "advice": "❌ Postpone pesticide spraying! High chance of rain (>70%) will wash away chemicals and waste money. Plan to spray tomorrow if weather clears.",
+      "applicable_crops": ["rice", "banana", "brinjal"]
+    },
+    {
+      "rule_id": "weather_rain_fertilizer",
+      "category": "weather", 
+      "priority": "medium",
+      "condition": {
+        "rainfall_probability": ">60",
+        "activity": "fertilizing"
+      },
+      "advice": "⚠️ Delay fertilizer application. Rain may cause nutrient runoff and soil erosion. Wait for drier conditions.",
+      "applicable_crops": ["rice", "banana", "brinjal"]
+    },
+    {
+      "rule_id": "weather_high_temp",
+      "category": "weather",
+      "priority": "medium", 
+      "condition": {
+        "temperature": ">35"
+      },
+      "advice": "🌡️ Very hot weather alert! Increase irrigation frequency and provide shade for sensitive crops. Avoid midday activities.",
+      "applicable_crops": ["banana", "brinjal"]
+    },
+    {
+      "rule_id": "rice_blast_humidity",
+      "category": "disease",
+      "priority": "medium",
+      "condition": {
+        "humidity": ">80",
+        "crop": "rice"
+      },
+      "advice": "🦠 High humidity detected! Monitor rice plants closely for blast disease and brown spot. Consider preventive fungicide application.",
+      "applicable_crops": ["rice"]
+    },
+    {
+      "rule_id": "banana_flowering_nutrition",
+      "category": "nutrition",
+      "priority": "medium",
+      "condition": {
+        "crop": "banana",
+        "stage": "flowering"
+      },
+      "advice": "🍌 Flowering stage banana needs extra potassium! Apply potassium-rich fertilizer (150g per plant) and ensure adequate water supply for good fruit development.",
+      "applicable_crops": ["banana"]
+    },
+    {
+      "rule_id": "wind_protection",
+      "category": "weather",
+      "priority": "medium",
+      "condition": {
+        "wind_speed": ">20"
+      },
+      "advice": "💨 Strong winds predicted! Provide support to tall crops like banana. Avoid spraying operations as chemicals will drift.",
+      "applicable_crops": ["banana", "brinjal"]
+    },
+    {
+      "rule_id": "seedling_drought",
+      "category": "irrigation",
+      "priority": "low",
+      "condition": {
+        "rainfall_probability": "<20",
+        "stage": "seedling"
+      },
+      "advice": "☀️ Dry conditions ahead. Increase irrigation for seedlings and consider mulching to retain soil moisture.",
+      "applicable_crops": ["rice", "banana", "brinjal"]
+    },
+    {
+      "rule_id": "brinjal_fruit_borer",
+      "category": "pest",
+      "priority": "medium",
+      "condition": {
+        "crop": "brinjal",
+        "stage": "flowering"
+      },
+      "advice": "🐛 Brinjal flowering stage: High risk of fruit and shoot borer attack! Install pheromone traps and monitor for bore holes in shoots.",
+      "applicable_crops": ["brinjal"]
+    }
+  ]
+}

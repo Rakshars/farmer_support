@@ -1,0 +1,52 @@
+{
+  "locations": {
+    "kochi": {
+      "name": "Kochi",
+      "state": "Kerala", 
+      "coordinates": {
+        "lat": 9.9312,
+        "lon": 76.2673
+      },
+      "mock_weather": {
+        "temperature": 28,
+        "humidity": 85,
+        "rainfall_probability": 75,
+        "wind_speed": 12,
+        "condition": "Cloudy",
+        "uv_index": 6
+      }
+    },
+    "thrissur": {
+      "name": "Thrissur",
+      "state": "Kerala",
+      "coordinates": {
+        "lat": 10.5276,
+        "lon": 76.2144
+      },
+      "mock_weather": {
+        "temperature": 30,
+        "humidity": 70,
+        "rainfall_probability": 30,
+        "wind_speed": 8,
+        "condition": "Sunny", 
+        "uv_index": 8
+      }
+    },
+    "palakkad": {
+      "name": "Palakkad", 
+      "state": "Kerala",
+      "coordinates": {
+        "lat": 10.7867,
+        "lon": 76.6548
+      },
+      "mock_weather": {
+        "temperature": 32,
+        "humidity": 60,
+        "rainfall_probability": 10,
+        "wind_speed": 15,
+        "condition": "Clear",
+        "uv_index": 9
+      }
+    }
+  }
+}

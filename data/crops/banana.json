@@ -1,0 +1,69 @@
+{
+  "crop_name": "banana",
+  "local_varieties": [
+    {
+      "name": "Nendran",
+      "duration_months": 12,
+      "season": "year_round",
+      "yield_potential": "25-30 tons/hectare"
+    },
+    {
+      "name": "Robusta",
+      "duration_months": 11,
+      "season": "year_round", 
+      "yield_potential": "35-40 tons/hectare"
+    },
+    {
+      "name": "Red Banana",
+      "duration_months": 14,
+      "season": "year_round",
+      "yield_potential": "20-25 tons/hectare"
+    }
+  ],
+  "growth_stages": {
+    "planting": {
+      "months": "0-2",
+      "activities": ["Dig pits 60x60x60 cm", "Add 10 kg organic manure per pit", "Plant tissue culture saplings"],
+      "fertilizer": "Organic manure 10 kg + Rock phosphate 200g per pit",
+      "water_requirement": "Regular watering, avoid waterlogging"
+    },
+    "seedling": {
+      "months": "2-4",
+      "activities": ["Mulching around plants", "Remove weeds", "Provide support if needed"],
+      "fertilizer": "Urea 50g + DAP 25g per plant monthly",
+      "water_requirement": "Water twice weekly in dry season"
+    },
+    "vegetative": {
+      "months": "4-8", 
+      "activities": ["Remove excess suckers", "Apply fertilizer", "Earthing up"],
+      "fertilizer": "Urea 100g + DAP 50g + Potash 100g per plant every 2 months",
+      "water_requirement": "Increase watering, mulch to retain moisture"
+    },
+    "flowering": {
+      "months": "8-10",
+      "activities": ["Support heavy bunches", "Remove male bud", "Cover bunches to protect from damage"],
+      "fertilizer": "High potassium fertilizer - Potash 150g per plant",
+      "water_requirement": "Critical period - ensure adequate water"
+    },
+    "harvesting": {
+      "months": "11-13",
+      "activities": ["Harvest when fingers are plump but green", "Handle carefully to avoid damage"],
+      "fertilizer": "No fertilizer needed",
+      "water_requirement": "Reduce watering before harvest"
+    }
+  },
+  "common_problems": [
+    {
+      "problem": "Panama disease",
+      "symptoms": "Yellowing and wilting of leaves",
+      "solution": "Remove affected plants, use resistant varieties",
+      "prevention": "Crop rotation, good drainage, disease-free planting material"
+    },
+    {
+      "problem": "Nematodes",
+      "symptoms": "Stunted growth, yellowing",
+      "solution": "Apply neem cake, use biocontrol agents",
+      "prevention": "Soil treatment before planting"
+    }
+  ]
+}

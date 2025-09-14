@@ -1,0 +1,64 @@
+{
+  "common_pests": [
+    {
+      "pest_name": "Brown Planthopper",
+      "scientific_name": "Nilaparvata lugens",
+      "affected_crops": ["rice"],
+      "identification": {
+        "appearance": "Small brown insects on lower part of stem",
+        "damage_symptoms": "Yellowing and drying of plants from bottom, hopperburn"
+      },
+      "favorable_conditions": {
+        "temperature": "25-30°C",
+        "humidity": ">80%",
+        "season": "Monsoon and post-monsoon"
+      },
+      "management": {
+        "chemical": ["Imidacloprid 17.8 SL @ 0.3ml/liter", "Buprofezin 25 EC @ 1ml/liter"],
+        "biological": ["Encourage spiders and mirid bugs", "Use yellow sticky traps"],
+        "cultural": ["Avoid close planting", "Remove weeds", "Use resistant varieties"]
+      },
+      "economic_threshold": "10 nymphs per hill"
+    },
+    {
+      "pest_name": "Fruit and Shoot Borer", 
+      "scientific_name": "Leucinodes orbonalis",
+      "affected_crops": ["brinjal"],
+      "identification": {
+        "appearance": "Pink caterpillars inside fruits and shoots",
+        "damage_symptoms": "Wilting of shoots, holes in fruits with frass"
+      },
+      "favorable_conditions": {
+        "temperature": "20-35°C",
+        "humidity": "65-75%",
+        "season": "Throughout the year"
+      },
+      "management": {
+        "chemical": ["Spinosad 45 SC @ 0.3ml/liter", "Emamectin benzoate 5 SG @ 0.5g/liter"],
+        "biological": ["Install pheromone traps @ 12/hectare", "Release Trichogramma @ 1,00,000/hectare"],
+        "cultural": ["Remove and destroy affected shoots", "Deep ploughing in summer", "Intercropping with coriander"]
+      },
+      "economic_threshold": "5% shoot damage or 10% fruit damage"
+    },
+    {
+      "pest_name": "Nematodes",
+      "scientific_name": "Radopholus similis", 
+      "affected_crops": ["banana"],
+      "identification": {
+        "appearance": "Microscopic worms in roots",
+        "damage_symptoms": "Stunted growth, yellowing leaves, toppling of plants"
+      },
+      "favorable_conditions": {
+        "temperature": "25-30°C",
+        "humidity": "High soil moisture",
+        "season": "Rainy season"
+      },
+      "management": {
+        "chemical": ["Carbofuran 3G @ 30g/plant", "Phorate 10G @ 20g/plant"],
+        "biological": ["Apply neem cake @ 1kg/plant", "Use Paecilomyces lilacinus"],
+        "cultural": ["Crop rotation with non-host crops", "Use tissue culture plants", "Soil solarization"]
+      },
+      "economic_threshold": "1000 nematodes per 100g soil"
+    }
+  ]
+}

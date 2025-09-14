@@ -1,0 +1,69 @@
+{
+  "crop_name": "rice",
+  "local_varieties": [
+    {
+      "name": "IR64",
+      "duration_days": 120,
+      "season": "kharif",
+      "yield_potential": "6-7 tons/hectare"
+    },
+    {
+      "name": "Jyothi", 
+      "duration_days": 125,
+      "season": "both",
+      "yield_potential": "5-6 tons/hectare"
+    },
+    {
+      "name": "Uma",
+      "duration_days": 110,
+      "season": "rabi", 
+      "yield_potential": "4-5 tons/hectare"
+    }
+  ],
+  "growth_stages": {
+    "planting": {
+      "days": "0-15",
+      "activities": ["Prepare nursery bed", "Select healthy seeds", "Soak seeds for 24 hours"],
+      "fertilizer": "Apply organic manure in nursery bed",
+      "water_requirement": "Keep nursery bed moist"
+    },
+    "seedling": {
+      "days": "15-30", 
+      "activities": ["Prepare main field", "Apply basal fertilizer", "Transplant 25-day old seedlings"],
+      "fertilizer": "DAP 50 kg/acre + Urea 25 kg/acre",
+      "water_requirement": "Maintain 2-3 cm standing water"
+    },
+    "vegetative": {
+      "days": "30-65",
+      "activities": ["Weed control", "First top dressing", "Monitor for pests"],
+      "fertilizer": "Urea 25 kg/acre at 30 days",
+      "water_requirement": "Maintain 3-5 cm water level"
+    },
+    "flowering": {
+      "days": "65-85",
+      "activities": ["Second top dressing", "Monitor for blast disease", "Ensure adequate water"],
+      "fertilizer": "Urea 25 kg/acre + Potash 25 kg/acre", 
+      "water_requirement": "Critical - maintain water level"
+    },
+    "harvesting": {
+      "days": "110-125",
+      "activities": ["Check grain maturity", "Drain field 10 days before harvest", "Harvest at 80% maturity"],
+      "fertilizer": "No fertilizer needed",
+      "water_requirement": "Drain field completely"
+    }
+  },
+  "common_problems": [
+    {
+      "problem": "Blast disease",
+      "symptoms": "Gray spots on leaves and neck",
+      "solution": "Apply Tricyclazole fungicide",
+      "prevention": "Avoid excess nitrogen, ensure good drainage"
+    },
+    {
+      "problem": "Brown planthopper", 
+      "symptoms": "Yellowing and drying of plants",
+      "solution": "Apply Imidacloprid or use resistant varieties",
+      "prevention": "Avoid close planting, remove weeds"
+    }
+  ]
+}
